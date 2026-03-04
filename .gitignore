@@ -1,0 +1,13 @@
+# Python (fichiers temporaires)
+__pycache__/
+*.py[cod]
+
+# IDE (fichiers de config VS Code)
+.vscode/
+
+# Binaires (On ne partage pas les outils Google, on donne le lien dans le README)
+platform-tools/
+*.exe
+
+# Divers
+*.bat
